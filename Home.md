@@ -1,5 +1,5 @@
 # ArchBANG Wiki
 
-Welcome to the ArchBANG wiki!
+This is ArchBANG wiki!
 
 ## Coming Soon
